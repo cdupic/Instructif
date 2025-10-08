@@ -51,7 +51,7 @@ import com.google.maps.model.TravelMode;
 
 public class GeoNetApi {
 
-    private static final String MA_CLE_GOOGLE_API = "AIzaSyBQl39F85GBKydbYSzVaIaAQzz4UXLJZ5E"; // (DASI-0x05@2025)
+    private static final String MA_CLE_GOOGLE_API = ""; // (DASI-0x05@2025)
 
     private static final GeoApiContext MON_CONTEXTE_GEOAPI = new GeoApiContext.Builder().apiKey(MA_CLE_GOOGLE_API).build();
 
